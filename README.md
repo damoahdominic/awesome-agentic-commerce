@@ -46,6 +46,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Arc](https://www.arc.network/)
 - [Swap Commerce](https://www.swap-commerce.com/)
 - [Lucid Agents](https://docs.daydreams.systems/)
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com) - USDT-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards via Ed25519 REST API & MIT MCP
 - [Dupe](https://dupe.com/)
 - [Upsonic](https://upsonic.ai/)
 - [Eesel AI](https://www.eesel.ai/)
