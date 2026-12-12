@@ -33,6 +33,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Stateset](https://www.stateset.com/)
 - [Simple Checkout](https://simplecheckout.ai/)
 - [MCP Pay](https://mcpay.tech/)
+- [MCPMails](https://mcpmails.com/) - Remote MCP server and HTTP x402 Base USDC router for physical USPS mail, Certified Mail, EDDM drops, and custom-domain agent email
 - [Skyfire](https://skyfire.xyz/)
 - [PayOS](https://payos.ai/)
 - [Payman](https://paymanai.com/)
