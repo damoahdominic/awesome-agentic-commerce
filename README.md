@@ -54,6 +54,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Saleor](https://saleor.io/agentic-commerce)
 - [OrcaQubits](https://orcaqubits-ai.com/)
 - [Zinc](https://www.zinc.com/)
+- [GiftAnalyzer](https://giftanalyzer.com/) - AI gift finder with a remote Streamable HTTP MCP server and HTTP x402 Base Mainnet USDC endpoints curating real gifts across eBay, Etsy, Amazon, and Open Library
 
 ## 🧩 Protocol Deep Dives
 
