@@ -54,6 +54,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Saleor](https://saleor.io/agentic-commerce)
 - [OrcaQubits](https://orcaqubits-ai.com/)
 - [Zinc](https://www.zinc.com/)
+- [Open Shop](https://buyopenshop.com) - online store whose catalog AI shopping agents can search and check out through its [MCP server](https://buyopenshop.com/mcp).
 
 ## 🧩 Protocol Deep Dives
 
