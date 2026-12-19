@@ -54,6 +54,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Saleor](https://saleor.io/agentic-commerce)
 - [OrcaQubits](https://orcaqubits-ai.com/)
 - [Zinc](https://www.zinc.com/)
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for inbound lead response, qualification, booking, and CRM workflow automation with human approval gates.
 
 ## 🧩 Protocol Deep Dives
 
