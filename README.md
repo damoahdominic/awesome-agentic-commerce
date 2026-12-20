@@ -106,6 +106,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Python Samples](https://github.com/google-agentic-commerce/AP2/tree/main/samples/python)
 - [Android Samples](https://github.com/google-agentic-commerce/AP2/tree/main/samples/android)
 - [Announcing AP2](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### A2A (Agent2Agent Protocol)
 - [A2A Documentation](https://a2a-protocol.org/latest/)
