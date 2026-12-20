@@ -54,6 +54,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Saleor](https://saleor.io/agentic-commerce)
 - [OrcaQubits](https://orcaqubits-ai.com/)
 - [Zinc](https://www.zinc.com/)
+- [Prokura Network](https://prokura.network/)
 
 ## 🧩 Protocol Deep Dives
 
@@ -186,6 +187,7 @@ This repository exists to document, track, and make sense of that shift.
 - [github.com/skyfire-xyz/skyfire-solutions-demo](https://github.com/skyfire-xyz/skyfire-solutions-demo)
 - [github.com/Ghostspeak/GhostSpeak](https://github.com/Ghostspeak/GhostSpeak)
 - [github.com/daydreamsai/lucid-agents](https://github.com/daydreamsai/lucid-agents)
+- [github.com/prokura-network/prokura-verify](https://github.com/prokura-network/prokura-verify)
 - [github.com/0xRustElite1111/x402-payments-protocol](https://github.com/0xRustElite1111/x402-payments-protocol)
 - [github.com/Logarithm-Labs/yield-analysis-sdk](https://github.com/Logarithm-Labs/yield-analysis-sdk)
 
