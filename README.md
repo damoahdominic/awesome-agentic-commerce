@@ -49,6 +49,7 @@ This repository exists to document, track, and make sense of that shift.
 - [Dupe](https://dupe.com/)
 - [Upsonic](https://upsonic.ai/)
 - [Eesel AI](https://www.eesel.ai/)
+- [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) - European multichannel e-commerce OS, <200ms WMS, and 0% GMV commission B2B wholesale marketplace with official OAuth 2.1 MCP (`com.warerushai/warerushai`) across 30+ webshops, 165 Mirakl marketplaces, and 60+ EU couriers
 - [Shopbeni](https://shopbeni.com/)
 - [Solenya](https://www.solenya.ai/)
 - [Saleor](https://saleor.io/agentic-commerce)
